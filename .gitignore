@@ -1,0 +1,36 @@
+# variables de entorno — nunca commitear
+.env
+
+# entorno virtual
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# datos y documentos cargados
+data/
+uploads/
+*.pdf
+*.docx
+
+# modelos descargados localmente
+models/
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# logs
+*.log
+logs/
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
